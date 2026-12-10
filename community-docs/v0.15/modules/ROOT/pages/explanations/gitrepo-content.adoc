@@ -341,7 +341,8 @@ You can use fleet `valuesFiles` referenced from `fleet.yaml` to:
 
 [Note]
 ====
-**Best practice**:  Whether you use helm `values.yaml`, `fleet.yaml` values:, or `valuesFiles`, never store credentials in these files. The recommended and safer approach is to use `valuesFrom`, which references Kubernetes Secrets or ConfigMaps. Although this requires creating the Secrets on downstream clusters, it ensures sensitive data is stored securely.
+**Best practice**:  Whether you use helm `values.yaml`, `fleet.yaml` values:, or `valuesFiles`, never store credentials in these files.
+The recommended and safer approach is to use `valuesFrom`, which references Kubernetes Secrets or ConfigMaps. It ensures sensitive data is stored securely.
 ====
 
 [#_using_valuesfrom]
