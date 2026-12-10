@@ -48,6 +48,7 @@ Workload namespace definitions can be restricted with `allowedTargetNamespaces` 
 == Adding A Private Git Repository
 
 {product_name} supports the following authentication mechanisms for private repositories:
+
 * HTTP basic auth
 * SSH auth keys
 * Github Apps
